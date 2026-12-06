@@ -1,0 +1,16 @@
+NAME: Chrome Ruleset (Split from Google Ruleset)
+SOURCE: https://github.com/schmidttt/surge-rules
+PURPOSE: Chrome / Chromium / ChromeOS related domains
+DOMAIN,cache.pack.google.com
+DOMAIN,redirector.c.pack.google.com
+DOMAIN-SUFFIX,blink.org
+DOMAIN-SUFFIX,chrome
+DOMAIN-SUFFIX,chrome.com
+DOMAIN-SUFFIX,chromebook.com
+DOMAIN-SUFFIX,chromecast.com
+DOMAIN-SUFFIX,chromeos.dev
+DOMAIN-SUFFIX,chromestatus.com
+DOMAIN-SUFFIX,chromium.org
+DOMAIN-SUFFIX,v8.dev
+DOMAIN-SUFFIX,v8project.org
+DOMAIN-SUFFIX,whatbrowser.org
